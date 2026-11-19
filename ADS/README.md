@@ -1,2 +1,2 @@
-# ADS
+# Algorithms and data structures
 Labs

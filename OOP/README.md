@@ -1,2 +1,2 @@
-# OOP
+# Object-oriented programming
 Labs
